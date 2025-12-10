@@ -1,0 +1,15 @@
+h1{
+    color: white;
+    margin: auto;
+    
+}
+body{
+    background-color: orange;
+}
+div{
+   text-align: center;
+   margin-top: 250px;
+}
+button:hover{
+    background-color: orange;
+}
